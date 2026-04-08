@@ -1,0 +1,23 @@
+.card:hover {
+    background-color: rgb(91, 245, 245);
+}
+
+.card:active {
+    background-color: green;
+}
+
+#Header {
+    background-color: aquamarine;
+}
+
+#Cards {
+    background-color: whitesmoke;
+}
+
+#Feedback {
+    background-color: skyblue;
+}
+
+#Footer {
+    background-color: rgb(115, 170, 253);
+}
